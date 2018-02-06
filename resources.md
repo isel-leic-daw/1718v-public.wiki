@@ -1,6 +1,6 @@
 # Resources #
 
-* Thoth ([LI61D](https://adeetc.thothapp.com/classes/DAW/1718v/LI61D/info) and [LI61N](https://adeetc.thothapp.com/classes/DAW/1718v/LI61N/info) will be used mostly for the following purposes. Everything else will be available via the [course's GitHub repository](https://github.com/isel-leic-daw/1718v-public).
+* Thoth ([LI61D](https://adeetc.thothapp.com/classes/DAW/1718v/LI61D/info) and [LI61N](https://adeetc.thothapp.com/classes/DAW/1718v/LI61N/info)) will be used mostly for the following purposes. Everything else will be available via the [course's GitHub repository](https://github.com/isel-leic-daw/1718v-public).
   * Student group organisation.
   * News. 
 
