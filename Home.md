@@ -1,3 +1,4 @@
 # Web Application Development, Spring 2018 #
 
-[Evaluation](evaluation)
+* [Evaluation](evaluation)
+* [Calendar](calendar)
