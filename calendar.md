@@ -10,6 +10,7 @@
 
 * W1 - 19/2
     * Plan: course introduction; Web APIs; revisit the architecture of the Web.
+    * [Introduction to Web APIs](Web-APIs)
 
 * W2 - 26/2
   * Plan: revisit the HTTP protocol; how to fail; representation design.
