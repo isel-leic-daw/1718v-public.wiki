@@ -106,6 +106,7 @@ Using this format presents several advantages when compared with constantly “r
   * Taking advantage of rich and well defined semantics for the specification defined fields – type, title, detail and instance.
   * Making the non-success responses easier to understand and handle, namely for developers that are familiar with this common format.
   * Being able to use common libraries to produce and consume this format.
+
 When using a response payload to represent the error details one might wonder if there is still a need to use proper 4xx or 5xx class codes to represents error.
 Namely, can’t we just use 200 for every response, independently of the outcome and have the client use the payload to distinguish them?
 My answer is an emphatic no: using 2xx status to represent non-success breaks the HTTP contract, which can have consequences on the behavior of intermediary components.
