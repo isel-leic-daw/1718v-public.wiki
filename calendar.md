@@ -11,11 +11,11 @@
 * W1 - 19/2
     * Course introduction; Web APIs; revisit the architecture of the Web.
     * [Introduction to Web APIs](Web-APIs)
-    * [Focus on the representation semantics, leave the transfer semantics to HTTP](https://blog.pedrofelix.org/2016/08/22/focus-on-the-representation-semantics-leave-the-transfer-semantics-to-http/)
-
+    
 * W2 - 26/2
   * Plan: revisit the HTTP protocol; how to fail; representation design.
   * [HTTP method selection](HTTP-method-selection)
+  * [Focus on the representation semantics, leave the transfer semantics to HTTP](https://blog.pedrofelix.org/2016/08/22/focus-on-the-representation-semantics-leave-the-transfer-semantics-to-http/)
 
 * W3 - 5/3
   * Plan: representation design, hypermedia, web linking, HAL, Siren, Collection+Json, JSON Home.
