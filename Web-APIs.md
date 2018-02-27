@@ -20,7 +20,7 @@ Web APIs are
       * Optimistic concurrency.
       * Security 
     * As a contrast, SOAP (initially from "Simple Object Access Protocol") uses HTTP and URIs, however
-      * SOAP is used only as a transport protocol for XML messages - always use `POST`, no HTTP caching, no HTTP.
+      * SOAP is used only as a transport protocol for XML messages - always use `POST`, no HTTP caching, no HTTP content negotiation.
       * Operation identification requires additional information from HTTP headers or SOAP message headers.
 
 ## Not exactly the same as *classic* APIs ##
