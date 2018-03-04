@@ -27,8 +27,8 @@
   * [Spring Web MVC](https://docs.spring.io/spring/docs/current/spring-framework-reference/web.html)
     * Focus on the architectural elements, namely controllers and pipeline. The configuration will be done differently because we will be using Spring Boot.
   * [Spring Web Flux](https://docs.spring.io/spring/docs/current/spring-framework-reference/web-reactive.html).
-  * [Spring Boot](https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/)
-  * [Spring Initializr](https://start.spring.io)
+  * [Spring Boot](https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/).
+  * [Spring Initializr](https://start.spring.io).
   * Project phase 1 requirements.
 
 * W4 - 12/3
