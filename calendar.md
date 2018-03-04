@@ -13,13 +13,22 @@
     * [Introduction to Web APIs](Web-APIs)
     
 * W2 - 26/2
-  * Plan: revisit the HTTP protocol; how to fail; representation design.
+  * Revisit the HTTP protocol; how to fail; representation design.
   * [HTTP method selection](HTTP-method-selection)
   * [Focus on the representation semantics, leave the transfer semantics to HTTP](https://blog.pedrofelix.org/2016/08/22/focus-on-the-representation-semantics-leave-the-transfer-semantics-to-http/)
   * [How to fail in HTTP APIs](How-to-fail-in-HTTP-APIs)
 
 * W3 - 5/3
   * Plan: IoC and DI, DI containers, Spring, Spring MVC, Spring Boot, Spring WebFlux.
+  * [Spring IoC and DI container](https://docs.spring.io/spring/docs/current/spring-framework-reference/core.html#beans). Skip over the XML configuration metadata, since we will not be using it. Focus on the Java based configuration, including annotations:
+    * [Configuration classes and factory methods](https://docs.spring.io/spring/docs/current/spring-framework-reference/core.html#beans-java).
+    * [Annotation based configuration](https://docs.spring.io/spring/docs/current/spring-framework-reference/core.html#beans-annotation-config).
+    * [Classpath scanning](https://docs.spring.io/spring/docs/current/spring-framework-reference/core.html#beans-classpath-scanning).
+  * [Spring Web MVC](https://docs.spring.io/spring/docs/current/spring-framework-reference/web.html)
+    * Focus on the architectural elements, namely controllers and pipeline. The configuration will be done differently because we will be using Spring Boot.
+  * [Spring Web Flux](https://docs.spring.io/spring/docs/current/spring-framework-reference/web-reactive.html).
+  * [Spring Boot](https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/)
+  * [Spring Initializr](https://start.spring.io)
   * Project phase 1 requirements.
 
 * W4 - 12/3
