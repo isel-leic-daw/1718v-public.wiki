@@ -19,11 +19,11 @@
   * [How to fail in HTTP APIs](How-to-fail-in-HTTP-APIs)
 
 * W3 - 5/3
-  * Plan: representation design, hypermedia, web linking, HAL, Siren, Collection+Json, JSON Home.
+  * Plan: IoC and DI, DI containers, Spring, Spring MVC, Spring Boot, Spring WebFlux.
   * Project phase 1 requirements.
 
 * W4 - 12/3
-  * Plan: IoC and DI, DI containers, Spring, Spring MVC, Spring Boot, Spring WebFlux.
+  * Plan: representation design, hypermedia, web linking, HAL, Siren, Collection+Json, JSON Home.
 
 * W5 - 19/3
   * Plan: the OpenAPI specification, GraphQL.
