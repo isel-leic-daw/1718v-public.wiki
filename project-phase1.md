@@ -28,5 +28,5 @@ Create an system for managing _checklists_, with support for _checklist template
 
 * The evaluation focus will be on the HTTP API documentation and implementation.
  
-* Release 1 must be delivery until April 7 , via the creation of a 0.1.0 tag on the GitHub repository.
+* Release 1 must be delivery until April 7, via the creation of a 0.1.0 tag on the GitHub repository.
  
