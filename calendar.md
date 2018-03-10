@@ -35,6 +35,7 @@
     * The projects with the "pl" identifier were done on the "night" classes.
 
 * W4 - 12/3
+  * Plan: continue with Spring MVC and Spring WebFlux.
   * Plan: representation design, hypermedia, web linking, HAL, Siren, Collection+Json, JSON Home.
 
 * W5 - 19/3
