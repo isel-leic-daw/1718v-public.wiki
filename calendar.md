@@ -29,7 +29,10 @@
   * [Spring Web Flux](https://docs.spring.io/spring/docs/current/spring-framework-reference/web-reactive.html).
   * [Spring Boot](https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/).
   * [Spring Initializr](https://start.spring.io).
-  * Project phase 1 requirements.
+  * [Project phase 1 requirements](https://github.com/isel-leic-daw/1718v-public/wiki/project-phase1).
+  * [Spring Boot examples](https://github.com/isel-leic-daw/1718v-public/tree/master/samples).
+  * [Spring Boot demos made during the classes](https://github.com/isel-leic-daw/1718v-public/tree/master/demos).
+    * The projects with the "pl" identifier were done on the "night" classes.
 
 * W4 - 12/3
   * Plan: representation design, hypermedia, web linking, HAL, Siren, Collection+Json, JSON Home.
