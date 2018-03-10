@@ -18,7 +18,7 @@ Create an system for managing _checklists_, with support for _checklist template
 
 * Storage should use a relational database management system, preferably PostgreSQL.
 
-* Authentication should use the [HTTP Basic scheme] (https://tools.ietf.org/html/rfc7617). Better authentication mechanisms will be introduced in future releases.
+* Authentication should use the [HTTP Basic scheme](https://tools.ietf.org/html/rfc7617). Better authentication mechanisms will be introduced in future releases.
 
 * Error information should use the format described in the [Problem Details for HTTP APIs](https://tools.ietf.org/html/rfc7807) specification.
 
