@@ -35,8 +35,14 @@
     * The projects with the "pl" identifier were done on the "night" classes.
 
 * W4 - 12/3
-  * Plan: continue with Spring MVC and Spring WebFlux.
+  * Continue with Spring MVC.
   * Plan: representation design, hypermedia, web linking, HAL, Siren, Collection+Json, JSON Home.
+  * [HAL-Hypermedia Application Language](https://tools.ietf.org/html/draft-kelly-json-hal-08).
+    * Example: [Amazon API Gateway](https://docs.aws.amazon.com/apigateway/api-reference/).
+  * [HAL-forms](https://rwcbook.github.io/hal-forms/).
+  * [The Siren media type](https://github.com/kevinswiber/siren).
+    * Example: [ZettaJS](https://github.com/zettajs/zetta/wiki/Client-API).
+  * [Collection+JSON](http://amundsen.com/media-types/collection/)
 
 * W5 - 19/3
   * Plan: the OpenAPI specification, GraphQL.
