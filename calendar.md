@@ -44,6 +44,7 @@
     * Example: [ZettaJS](https://github.com/zettajs/zetta/wiki/Client-API).
   * [Collection+JSON](http://amundsen.com/media-types/collection/)
   * [Podcast feed example](http://feeds.feedburner.com/se-radio?format=xml)
+  * [schema.org](schema.org)
 
 * W5 - 19/3
   * Plan: the OpenAPI specification, GraphQL.
