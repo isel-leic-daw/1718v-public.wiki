@@ -36,6 +36,7 @@
 
 * W4 - 12/3
   * Continue with Spring MVC.
+    * [Exception handling](https://docs.spring.io/spring/docs/current/spring-framework-reference/web.html#mvc-exceptionhandlers)
   * Plan: representation design, hypermedia, web linking, HAL, Siren, Collection+Json, JSON Home.
   * [HAL-Hypermedia Application Language](https://tools.ietf.org/html/draft-kelly-json-hal-08).
     * Example: [Amazon API Gateway](https://docs.aws.amazon.com/apigateway/api-reference/).
@@ -52,6 +53,8 @@
 
 * W6 - 26/3
   * Plan: Web API consumption, HTTP clients, request pipelines, circuit-breaking, connection handling.
+  
+* Easter break
   * Project phase 1 delivery (7 April).
 
 * W7 - 9/4
