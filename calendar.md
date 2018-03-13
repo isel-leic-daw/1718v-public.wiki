@@ -45,6 +45,7 @@
   * [Collection+JSON](http://amundsen.com/media-types/collection/)
   * [Podcast feed example](http://feeds.feedburner.com/se-radio?format=xml)
   * [schema.org](schema.org)
+  * [JSON-LD basic concepts](https://json-ld.org/spec/latest/json-ld/#basic-concepts) 
 
 * W5 - 19/3
   * Plan: the OpenAPI specification, GraphQL.
