@@ -43,6 +43,7 @@
   * [HAL-forms](https://rwcbook.github.io/hal-forms/).
   * [The Siren media type](https://github.com/kevinswiber/siren).
     * Example: [ZettaJS](https://github.com/zettajs/zetta/wiki/Client-API).
+      * ["You Need an API for that Gadget"](https://www.youtube.com/watch?v=ogrHFkLIIAk) presentation.
   * [Collection+JSON](http://amundsen.com/media-types/collection/)
   * [Podcast feed example](http://feeds.feedburner.com/se-radio?format=xml)
   * [schema.org](schema.org)
