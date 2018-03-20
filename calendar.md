@@ -46,7 +46,7 @@
       * ["You Need an API for that Gadget"](https://www.youtube.com/watch?v=ogrHFkLIIAk) presentation.
   * [Collection+JSON](http://amundsen.com/media-types/collection/)
   * [Podcast feed example](http://feeds.feedburner.com/se-radio?format=xml)
-  * [schema.org](schema.org)
+  * [schema.org](http://schema.org)
   * [JSON-LD basic concepts](https://json-ld.org/spec/latest/json-ld/#basic-concepts) 
 
 * W5 - 19/3
