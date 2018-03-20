@@ -50,7 +50,10 @@
   * [JSON-LD basic concepts](https://json-ld.org/spec/latest/json-ld/#basic-concepts) 
 
 * W5 - 19/3
-  * Plan: the OpenAPI specification, GraphQL.
+  * Week 4 continuation.
+  * [The OpenAPI specification](https://www.openapis.org)
+  * [GraphQL](https://graphql.org/learn/)
+  * [GitHub API v4](https://developer.github.com/v4/)
 
 * W6 - 26/3
   * Plan: Web API consumption, HTTP clients, request pipelines, circuit-breaking, connection handling.
