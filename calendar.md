@@ -56,7 +56,7 @@
   * [The OpenAPI specification](https://www.openapis.org)
   * [GraphQL](https://graphql.org/learn/)
   * [GitHub API v4](https://developer.github.com/v4/)
-  * [Examples using GraphQL and the GitHub API](https://github.com/isel-leic-daw/1718v-public/tree/master/samples/http-requests).
+  * [Examples using GraphQL and the GitHub API](https://github.com/isel-leic-daw/1718v-public/tree/master/samples/http-requests)
 
 * W6 - 26/3  
   * Plan: Web API consumption, HTTP clients, request pipelines, circuit-breaking, connection handling.
