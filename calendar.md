@@ -52,7 +52,7 @@
 
 * W5 - 19/3
   * Week 4 continuation.
-  * [Chapter 6. Media Type Selection and Design](https://web.archive.org/web/20170716210048/http://chimera.labs.oreilly.com:80/books/1234000001708/ch06.html#_reference_data)
+  * [Chapter 6. Media Type Selection and Design](https://web.archive.org/web/20170716210048/http://chimera.labs.oreilly.com:80/books/1234000001708/ch06.html)
   * [The OpenAPI specification](https://www.openapis.org)
   * [GraphQL](https://graphql.org/learn/)
   * [GitHub API v4](https://developer.github.com/v4/)
