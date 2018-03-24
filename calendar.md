@@ -37,7 +37,7 @@
 * W4 - 12/3
   * Continue with Spring MVC.
     * [Exception handling](https://docs.spring.io/spring/docs/current/spring-framework-reference/web.html#mvc-exceptionhandlers)
-  * Plan: representation design, hypermedia, web linking, HAL, Siren, Collection+Json, JSON Home.
+  * Representation design, hypermedia, web linking, HAL, Siren, Collection+Json, JSON Home.
   * [HAL-Hypermedia Application Language](https://tools.ietf.org/html/draft-kelly-json-hal-08).
     * Example: [Amazon API Gateway](https://docs.aws.amazon.com/apigateway/api-reference/).
   * [HAL-forms](https://rwcbook.github.io/hal-forms/).
@@ -45,6 +45,7 @@
     * Example: [ZettaJS](https://github.com/zettajs/zetta/wiki/Client-API).
       * ["You Need an API for that Gadget"](https://www.youtube.com/watch?v=ogrHFkLIIAk) presentation.
   * [Collection+JSON](http://amundsen.com/media-types/collection/)
+  * [JSON Home](https://mnot.github.io/I-D/json-home/)
   * [Podcast feed example](http://feeds.feedburner.com/se-radio?format=xml)
   * [schema.org](http://schema.org)
   * [JSON-LD basic concepts](https://json-ld.org/spec/latest/json-ld/#basic-concepts) 
@@ -55,7 +56,7 @@
   * [GraphQL](https://graphql.org/learn/)
   * [GitHub API v4](https://developer.github.com/v4/)
 
-* W6 - 26/3
+* W6 - 26/3  
   * Plan: Web API consumption, HTTP clients, request pipelines, circuit-breaking, connection handling.
   
 * Easter break
