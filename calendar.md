@@ -58,7 +58,8 @@
   * [GitHub API v4](https://developer.github.com/v4/)
   * [Examples using GraphQL and the GitHub API](https://github.com/isel-leic-daw/1718v-public/tree/master/samples/http-requests)
 
-* W6 - 26/3  
+* W6 - 26/3
+  * [The Enterprise Media Distribution Platform At The End Of This Book.](https://www.crummy.com/writing/speaking/2015-RESTFest/)  
   * Plan: Web API consumption, HTTP clients, request pipelines, circuit-breaking, connection handling.
   
 * Easter break
