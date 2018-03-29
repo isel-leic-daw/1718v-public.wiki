@@ -62,7 +62,7 @@
 * W6 - 26/3
   * Context for a real-world hypermedia based API - [The Enterprise Media Distribution Platform At The End Of This Book.](https://www.crummy.com/writing/speaking/2015-RESTFest/)  
   * REST (Representational State Transfer) Architectural Style.
-    * [Roy Fielding PhD Thesis.](https://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm).
+    * [Roy Fielding PhD Thesis.](https://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm)
     * [Principled Design of the Modern Web Architecture (journal paper).](https://www.ics.uci.edu/~taylor/documents/2002-REST-TOIT.pdf)
     * ["REST APIs must be hypertext-driven".](http://roy.gbiv.com/untangled/2008/rest-apis-must-be-hypertext-driven)
   * [HTTP Caching.](https://tools.ietf.org/html/rfc7234)
