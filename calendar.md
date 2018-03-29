@@ -54,13 +54,20 @@
   * Week 4 continuation.
   * [Chapter 6. Media Type Selection and Design](https://web.archive.org/web/20170716210048/http://chimera.labs.oreilly.com:80/books/1234000001708/ch06.html)
   * [The OpenAPI specification](https://www.openapis.org)
+  * [A Visual Guide to What's New in ~~Swagger~~ OpenAPI 3.0.](https://blog.readme.io/an-example-filled-guide-to-swagger-3-2/)
   * [GraphQL](https://graphql.org/learn/)
   * [GitHub API v4](https://developer.github.com/v4/)
   * [Examples using GraphQL and the GitHub API](https://github.com/isel-leic-daw/1718v-public/tree/master/samples/http-requests)
 
 * W6 - 26/3
-  * [The Enterprise Media Distribution Platform At The End Of This Book.](https://www.crummy.com/writing/speaking/2015-RESTFest/)  
-  * Plan: Web API consumption, HTTP clients, request pipelines, circuit-breaking, connection handling.
+  * Context for a real-world hypermedia based API - [The Enterprise Media Distribution Platform At The End Of This Book.](https://www.crummy.com/writing/speaking/2015-RESTFest/)  
+  * REST (Representational State Transfer) Architectural Style.
+    * [Roy Fielding PhD Thesis.](https://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm).
+    * [Principled Design of the Modern Web Architecture (journal paper).](https://www.ics.uci.edu/~taylor/documents/2002-REST-TOIT.pdf)
+    * ["REST APIs must be hypertext-driven".](http://roy.gbiv.com/untangled/2008/rest-apis-must-be-hypertext-driven)
+  * [HTTP Caching.](https://tools.ietf.org/html/rfc7234)
+  * [Prefer header.](https://tools.ietf.org/html/rfc7240)
+    
   
 * Easter break
   * Project phase 1 delivery (7 April).
