@@ -77,6 +77,7 @@
   * [Exploring JS](http://exploringjs.com/)
   * [Jest](https://facebook.github.io/jest/)
   * [StandardJS](https://standardjs.com/)
+  * [Using `fetch`](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)
 
 * W8 - 16/4
   * Plan: React - shadow DOM, components, elements, instances, JSX, component lifecycle.
