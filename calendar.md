@@ -74,6 +74,9 @@
 
 * W7 - 9/4
   * Plan: ES6 - promises, classes, destructuring, modules, transpilation, fetch.
+  * [Exploring JS](http://exploringjs.com/)
+  * [Jest](https://facebook.github.io/jest/)
+  * [StandardJS](https://standardjs.com/)
 
 * W8 - 16/4
   * Plan: React - shadow DOM, components, elements, instances, JSX, component lifecycle.
