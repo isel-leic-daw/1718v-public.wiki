@@ -79,6 +79,7 @@
   * [Jest](https://facebook.github.io/jest/)
   * [StandardJS](https://standardjs.com/)
   * [Exploring JS](http://exploringjs.com/)
+    * See: restructuring, spread and rest operators, string interpolation, classes, promises, and async-await 
   * [Using `fetch`](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)
 
 * W8 - 16/4
