@@ -83,6 +83,7 @@
   * [Using `fetch`](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)
   * Modules
     * [CommonJS Modules](http://www.commonjs.org/specs/modules/1.0/)
+    * ["Module Patterns"](https://leanpub.com/modulepatterns)
 
 * W8 - 16/4
   * Plan: React - shadow DOM, components, elements, instances, JSX, component lifecycle.
