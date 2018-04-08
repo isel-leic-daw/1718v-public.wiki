@@ -81,6 +81,8 @@
   * [Exploring JS](http://exploringjs.com/)
     * See: restructuring, spread and rest operators, string templates, classes, promises, and async-await 
   * [Using `fetch`](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)
+  * Modules
+    * [CommonJS Modules](http://www.commonjs.org/specs/modules/1.0/)
 
 * W8 - 16/4
   * Plan: React - shadow DOM, components, elements, instances, JSX, component lifecycle.
