@@ -74,6 +74,7 @@
 
 * W7 - 9/4
   * Plan: ES6 - promises, classes, destructuring, modules, transpilation, fetch.
+  * [TC39 standardisation process](http://2ality.com/2015/11/tc39-process.html)
   * [Exploring JS](http://exploringjs.com/)
   * [Jest](https://facebook.github.io/jest/)
   * [StandardJS](https://standardjs.com/)
