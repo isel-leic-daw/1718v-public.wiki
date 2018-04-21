@@ -86,11 +86,13 @@
     * ["Module Patterns"](https://leanpub.com/modulepatterns)
 
 * W8 - 16/4
-  * Plan: React - shadow DOM, components, elements, instances, JSX, component lifecycle.
+  * React - virtual DOM, components, elements, instances, JSX, component lifecycle.
   * [ReactJS Hello World](https://reactjs.org/docs/hello-world.html)
 
 * W9 - 23/4
-  * Plan: React and State management, examples, Redux.
+  * React - component lifecycle, components vs. instance vs. elements, application state management, examples.
+  * [React Components, Elements, and Instances](https://reactjs.org/blog/2015/12/18/react-components-elements-and-instances.html).
+  * [Update on Async Rendering](https://reactjs.org/blog/2018/03/27/update-on-async-rendering.html) - contains usage examples for the new lifecycle methods.
   * Project phase 2 requirements.
 
 * W10 - 30/4
