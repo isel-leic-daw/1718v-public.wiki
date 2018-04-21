@@ -16,3 +16,17 @@
 * `componentDidMount`
   * Called after the instance is mounted and and rendered.
   * Should be used to start asynchronous tasks, such as network requests or scheduled actions.
+
+* `shouldComponentUpdate(nextProps, nextState)`
+  * Used to determine if a new update is needed due to the new `props` and `state` values.
+  * Defaults to `true`.
+  * Should be implemented if `props` and `state` changes do not always imply a new `render`.
+
+* `componentDidUpdate(oldProps, oldState)`
+  * Called after the instance was updated.
+  * Can be used to start asynchronous tasks, such as network requests or scheduled actions.
+
+* `componentWillUnmount`
+  * Called before the component is unmounted.
+  * Should be used to terminate any pending asynchronous actions`.
+  
