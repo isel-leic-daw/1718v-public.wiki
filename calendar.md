@@ -93,6 +93,7 @@
   * React - component lifecycle, components vs. instance vs. elements, application state management, examples.
   * [React Components, Elements, and Instances](https://reactjs.org/blog/2015/12/18/react-components-elements-and-instances.html).
   * [Update on Async Rendering](https://reactjs.org/blog/2018/03/27/update-on-async-rendering.html) - contains usage examples for the new lifecycle methods.
+  * [Glossary of React terms](https://reactjs.org/docs/glossary.html).
   * Project phase 2 requirements.
 
 * W10 - 30/4
