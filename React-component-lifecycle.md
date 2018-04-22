@@ -29,4 +29,6 @@
 * `componentWillUnmount`
   * Called before the component is unmounted.
   * Should be used to terminate any pending asynchronous actions`.
+
+![React lifecycle - credits to D. Abramov](https://raw.githubusercontent.com/isel-leic-daw/1718v-public/master/imgs/react-lifecycle-dan-abramov.jpg)
   
