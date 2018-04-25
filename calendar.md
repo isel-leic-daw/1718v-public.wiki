@@ -98,7 +98,9 @@
 
 * W10 - 30/4
   * Plan: the history API, client-side routing.
-  * [Presentational and Container Components, by Dan Abramov](https://medium.com/@dan_abramov/smart-and-dumb-components-7ca2f9a7c7d0)
+  * [Presentational and Container Components, by Dan Abramov](https://medium.com/@dan_abramov/smart-and-dumb-components-7ca2f9a7c7d0).
+  * [Browser history API](https://developer.mozilla.org/en-US/docs/Web/API/History_API)
+  * [React Router v4 documentation](https://reacttraining.com/react-router/web/guides/philosophy)
   * National holiday on Tuesday.
 
 * W11 - 7/5
