@@ -98,6 +98,7 @@
 
 * W10 - 30/4
   * Plan: the history API, client-side routing.
+  * [Presentational and Container Components, by Dan Abramov](https://medium.com/@dan_abramov/smart-and-dumb-components-7ca2f9a7c7d0)
   * National holiday on Tuesday.
 
 * W11 - 7/5
