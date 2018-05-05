@@ -105,6 +105,7 @@
 
 * W11 - 7/5
   * Plan: delegated authentication and the OIDC protocol, server-side implementation, client-side implementation.
+  * [Cross Origin Resource Sharing](https://web.archive.org/web/20170717131440/http://chimera.labs.oreilly.com:80/books/1234000001708/ch15.html#_cross_origin_resource_sharing)
 
 * W12 - 14/5
   * Plan: running a Spring Boot application on a VM, environment provisioning, logging and monitoring.
