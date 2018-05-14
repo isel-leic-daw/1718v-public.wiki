@@ -3,8 +3,8 @@
 ## Important dates ##
 
 * Project phase 1 delivery: 7 April
-* Project phase 2 delivery: 19 May
-* Project phase 3 delivery: 9 June
+* Project phase 2 delivery: ~~19 May~~ 26 May
+* Project phase 3 delivery: 9 June (probably it will be extended).
 
 ## Weeks ##
 
