@@ -108,16 +108,19 @@
   * [Cross Origin Resource Sharing](https://web.archive.org/web/20170717131440/http://chimera.labs.oreilly.com:80/books/1234000001708/ch15.html#_cross_origin_resource_sharing)
 
 * W12 - 14/5
-  * Plan: running a Spring Boot application on a VM, environment provisioning, logging and monitoring.
-  * Project phase 2 delivery (19 May)
-
+  * Wrap-up authentication and authorization
+  * Laboratorial classes
+  
 * W13 - 21/5
+  * Plan: running a Spring Boot application on a VM, environment provisioning, logging and monitoring.
+  * Project phase 2 delivery (26 May)
+
+* W14 - 28/5
   * Plan: clustering and load balancing; nginx; containers.
   * Project phase 3 requirements.
 
-* W14 - 28/5
-  * Plan: container orchestration and Kubernetes.
-
 * W15 - 4/6
+  * Plan: container orchestration and Kubernetes.
   * Plan: labs and wrapping-up
   * Project phase 3 delivery (9 June)
+  
