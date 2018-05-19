@@ -42,5 +42,5 @@
 
 ## Running the Spring Boot project
 
-* Run `sudo java -jar gcp-0.0.1-SNAPSHOT.jar --server.port=80``
+* Run `sudo java -jar gcp-0.0.1-SNAPSHOT.jar --server.port=80`
 * Access `http://<instance IP>/hello` in the browser
