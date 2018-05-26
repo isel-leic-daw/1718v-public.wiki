@@ -29,7 +29,7 @@
 
 * Inside the VM run
   * `sudo yum update`
-  * `sudo yum install java-1.8.0-openjdk``
+  * `sudo yum install java-1.8.0-openjdk`
 * Check that the Java JRE is properly configured by running `java -version`
 
 ## Create Spring Boot project
