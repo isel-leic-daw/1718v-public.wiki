@@ -13,6 +13,7 @@ The third and last phase of the DAW project has two main goals:
 * Deploy the Java service containing the HTTP API in GCP Compute VMs.
   * Have at least two instances running behind a nginx-based load balancer.
   * Use a [Cloud SQL PostgreSQL instance](https://cloud.google.com/sql/docs/postgres/).
+  * The static resources for the browser-based application should be delivered by the nginx node.
 
 * Deploy the MITREid Connect Server in a single instance, without load-balancing.
 
