@@ -18,9 +18,9 @@ The third and last phase of the DAW project has two main goals:
 
 ## Delivery
 
-* This third and last phase must be delivery until June 23 (end of week 17), via the creation of a 1.0.0 tag on the GitHub repository and also by having the complete system deployed on GCP.
+* This third and last phase must be delivery until June 23 (end of week 15+2), via the creation of a `1.0.0` tag on the GitHub repository and also by having the complete system deployed on GCP.
 
 * The GitHub repository must include:
   * Documentation on how to access the application.
-  * The deployment and management scripts used.
+  * The used deployment and management scripts.
   * A description of the physical architecture.
