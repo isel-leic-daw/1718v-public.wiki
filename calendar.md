@@ -116,11 +116,10 @@
   * Project phase 2 delivery (26 May)
 
 * W14 - 28/5
-  * Plan: clustering and load balancing; nginx; containers.
+  * Plan: clustering and load balancing; nginx.
   * Project phase 3 requirements.
 
 * W15 - 4/6
-  * Plan: container orchestration and Kubernetes.
   * Plan: labs and wrapping-up
   * Project phase 3 delivery (9 June)
   
