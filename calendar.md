@@ -116,7 +116,10 @@
   * Project phase 2 delivery (26 May)
 
 * W14 - 28/5
-  * Plan: clustering and load balancing; nginx.
+  * Clustering and load balancing
+  * nginx
+    * [Beginner's Guide](http://nginx.org/en/docs/beginners_guide.html)
+    * [HTTP load balancing](https://docs.nginx.com/nginx/admin-guide/load-balancer/http-load-balancer/)
   * Project phase 3 requirements.
 
 * W15 - 4/6
