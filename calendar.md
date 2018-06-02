@@ -97,7 +97,7 @@
   * Project phase 2 requirements.
 
 * W10 - 30/4
-  * Plan: the history API, client-side routing.
+  * The history API, client-side routing.
   * [Presentational and Container Components, by Dan Abramov](https://medium.com/@dan_abramov/smart-and-dumb-components-7ca2f9a7c7d0).
   * [Browser history API](https://developer.mozilla.org/en-US/docs/Web/API/History_API)
   * [React Router v4 documentation](https://reacttraining.com/react-router/web/guides/philosophy)
@@ -123,6 +123,5 @@
   * Project phase 3 requirements.
 
 * W15 - 4/6
-  * Plan: labs and wrapping-up
-  * Project phase 3 delivery (9 June)
+  * Labs and wrapping-up
   
