@@ -19,7 +19,7 @@
   * [How to fail in HTTP APIs](How-to-fail-in-HTTP-APIs)
 
 * W3 - 5/3
-  * Plan: IoC and DI, DI containers, Spring, Spring MVC, Spring Boot, Spring WebFlux.
+  * IoC and DI, DI containers, Spring, Spring MVC, Spring Boot, Spring WebFlux.
   * [Spring IoC and DI container](https://docs.spring.io/spring/docs/current/spring-framework-reference/core.html#beans). Skip over the XML configuration metadata, since we will not be using it. Focus on the Java based configuration, including annotations:
     * [Configuration classes and factory methods](https://docs.spring.io/spring/docs/current/spring-framework-reference/core.html#beans-java).
     * [Annotation based configuration](https://docs.spring.io/spring/docs/current/spring-framework-reference/core.html#beans-annotation-config).
@@ -104,7 +104,7 @@
   * National holiday on Tuesday.
 
 * W11 - 7/5
-  * Plan: delegated authentication and the OIDC protocol, server-side implementation, client-side implementation.
+  * Delegated authentication and the OIDC protocol, server-side implementation, client-side implementation.
   * [Cross Origin Resource Sharing](https://web.archive.org/web/20170717131440/http://chimera.labs.oreilly.com:80/books/1234000001708/ch15.html#_cross_origin_resource_sharing)
 
 * W12 - 14/5
@@ -112,7 +112,7 @@
   * Laboratorial classes
   
 * W13 - 21/5
-  * Plan: running a Spring Boot application on a VM, environment provisioning, logging and monitoring.
+  * Running a Spring Boot application on a VM, environment provisioning, logging and monitoring.
   * Project phase 2 delivery (26 May)
 
 * W14 - 28/5
