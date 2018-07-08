@@ -5,7 +5,7 @@
 * 9:00 - LI61D - Grupo 4
 * 9:30 - Grupo 5
 * 10:00 - Grupo 11
-* 10:30 - available, edit with group number
+* 10:30 - Grupo 7
 * 11:00 - Grupo 1
 * 11:30 - LI61D - G14
 * 12:00 - LI61D - Grupo 18
