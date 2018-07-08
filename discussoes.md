@@ -4,7 +4,7 @@
 
 * 9:00 - available, edit with group number
 * 9:30 - available, edit with group number
-* 10:00 - available, edit with group number
+* 10:00 - Grupo 11
 * 10:30 - available, edit with group number
 * 11:00 - Grupo 1
 * 11:30 - available, edit with group number
