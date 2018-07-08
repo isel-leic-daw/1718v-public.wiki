@@ -3,7 +3,7 @@
 ## Tuesday, 17 July 
 
 * 9:00 - LI61D - Grupo 4
-* 9:30 - available, edit with group number
+* 9:30 - Grupo 5
 * 10:00 - Grupo 11
 * 10:30 - available, edit with group number
 * 11:00 - Grupo 1
