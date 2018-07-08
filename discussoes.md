@@ -8,7 +8,7 @@
 * 10:30 - available, edit with group number
 * 11:00 - Grupo 1
 * 11:30 - available, edit with group number
-* 12:00 - available, edit with group number
+* 12:00 - LI61D - Grupo 18
 
 * 14:00 - available, edit with group number
 * 14:30 - available, edit with group number
