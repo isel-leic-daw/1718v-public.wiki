@@ -29,7 +29,7 @@
 ## Wednesday, 18 July
 
 * 19:00 - available for LI61N/MEIC, edit with group number
-* 19:30 - LI61N, G8
+* 19:30 - LI61N, Grupo 8
 * 20:00 - available for LI61N/MEIC, edit with group number
 * 20:30 - available for LI61N/MEIC, edit with group number
 * 21:00 - available for LI61N/MEIC, edit with group number
