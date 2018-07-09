@@ -22,7 +22,7 @@
 
 * 19:00 - LI61N, G6
 * 19:30 - LI61N, G9
-* 20:00 - available for LI61N/MEIC, edit with group number
+* 20:00 - L161N, G4
 * 20:30 - available for LI61N/MEIC, edit with group number
 * 21:00 - available for LI61N/MEIC, edit with group number
 
