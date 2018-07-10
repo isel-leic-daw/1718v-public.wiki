@@ -28,7 +28,7 @@
 
 ## Wednesday, 18 July
 
-* 19:00 - available for LI61N/MEIC, edit with group number
+* 19:00 - LI61N, G14
 * 19:30 - LI61N, Grupo 8
 * 20:00 - LI61N, G2
 * 20:30 - LI61N, G11
