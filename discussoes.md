@@ -17,7 +17,7 @@
 * 16:00 - LI61D - Grupo 16
 * 16:30 - LI61D, G9
 * 17:00 - available, edit with group number
-* 17:30 - available, edit with group number
+* 17:30 - LI61N, G14
 * 18:00 - LI61D, G13
 
 * 19:00 - LI61N, G6
@@ -28,7 +28,7 @@
 
 ## Wednesday, 18 July
 
-* 19:00 - LI61N, G14
+* 19:00 - available for LI61N/MEIC, edit with group number
 * 19:30 - LI61N, Grupo 8
 * 20:00 - LI61N, G2
 * 20:30 - LI61N, G11
