@@ -5,7 +5,7 @@
 ## Tuesday, 31 July 
 
 * 18:30 - LI61N - Grupo 8
-* 19:00 - available, edit with group number
+* 19:00 - LI61D - Grupo 19
 * 19:30 - LI61N - Group 2
 * 20:00 - LI61N - Group 6
 * 20:30 - available, edit with group number
