@@ -1,5 +1,15 @@
 # Project evaluation calendar #
 
+# "Época Especial" #
+
+## Tuesday, 31 July 
+
+* 18:30 - available, edit with group number
+* 19:00 - available, edit with group number
+* 19:30 - available, edit with group number
+* 20:00 - available, edit with group number
+* 20:30 - available, edit with group number
+
 ## Tuesday, 17 July 
 
 * 9:00 - LI61D - Grupo 4
