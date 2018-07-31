@@ -8,7 +8,7 @@
 * 19:00 - LI61D - Grupo 19
 * 19:30 - LI61N - Group 2
 * 20:00 - LI61N - Group 6
-* 20:30 - available, edit with group number
+* 20:30 - LI61N - Group 10
 
 ## Tuesday, 17 July 
 
